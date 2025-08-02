@@ -1,0 +1,36 @@
+.Behruz_1{
+    padding-top: 10px;
+    background-color: rgb(72, 122, 84);
+    padding-bottom: 120px;
+}
+h1{
+    background-color: black;
+    color: white;
+    margin: auto;
+    text-align: center;
+    width: 400px;
+    font-size: 48px;
+    padding-top: 10px;
+    padding-bottom: 8px;
+    margin-bottom: 35px;
+}
+.Box_1{
+    background-color: black;
+    border: 3px solid red;
+}
+.Box_2{
+    background-color: aqua;
+    margin: auto;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 29px;
+    margin: 20px 20px;
+}
+.Box_3{
+    background-color: aqua;
+    margin: auto;
+    text-align: center;
+    margin-top: 25px;
+    font-size: 29px;
+    margin: 20px 20px;
+}
